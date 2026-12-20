@@ -439,29 +439,25 @@ The following table describes representative API operations. Update paths to mat
 
 ## 11. Dashboard Preview
 
-Add screenshots of the actual application in this section.
+### Business Analytics Dashboard (Dark Mode · Live INR Metrics)
 
-### Business Analytics Dashboard
-
-![Business Analytics Dashboard](screenshots/dashboard.png)
+![Business Analytics Dashboard](docs/screenshots/dashboard.jpg)
 
 ### Product Management
 
-![Product Management](screenshots/products.png)
+![Product Management](docs/screenshots/products.jpg)
 
 ### Inventory Management
 
-![Inventory Management](screenshots/inventory.png)
+![Inventory Management](docs/screenshots/inventory.jpg)
 
 ### Sales Management
 
-![Sales Management](screenshots/sales.png)
+![Sales Management](docs/screenshots/sales-invoices.jpg)
 
 ### Purchase Management
 
-![Purchase Management](screenshots/purchases.png)
-
-Replace these image paths with screenshots committed to the repository.
+![Purchase Management](docs/screenshots/purchases.jpg)
 
 ---
 
