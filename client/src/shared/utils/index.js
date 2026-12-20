@@ -5,17 +5,26 @@ export const cn = (...classes) => classes.filter(Boolean).join(' ');
 
 export const formatDate = (date) => {
   if (!date) return 'N/A';
-  return new Date(date).toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' });
+  return new Date(date).toLocaleDateString('en-IN', { year: 'numeric', month: 'short', day: 'numeric' });
 };
 
+const INR_FORMATTER = new Intl.NumberFormat('en-IN', {
+  style: 'currency',
+  currency: 'INR',
+  minimumFractionDigits: 2,
+  maximumFractionDigits: 2,
+});
+
 export const formatCurrency = (value) => {
-  if (value === null || value === undefined) return '$0.00';
-  return new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' }).format(value);
+  if (value === null || value === undefined || value === '' || Number.isNaN(Number(value))) {
+    return INR_FORMATTER.format(0);
+  }
+  return INR_FORMATTER.format(Number(value));
 };
 
 export const formatNumber = (value) => {
-  if (value === null || value === undefined) return '0';
-  return new Intl.NumberFormat('en-US').format(value);
+  if (value === null || value === undefined || Number.isNaN(Number(value))) return '0';
+  return new Intl.NumberFormat('en-IN').format(Number(value));
 };
 
 export const timeAgo = (timestamp) => {

@@ -1,9 +1,112 @@
-@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --surface: 255 255 255;
+  --neutral-50: 250 250 250;
+  --neutral-100: 245 245 245;
+  --neutral-200: 229 229 229;
+  --neutral-300: 212 212 212;
+  --neutral-400: 163 163 163;
+  --neutral-500: 115 115 115;
+  --neutral-600: 82 82 82;
+  --neutral-700: 64 64 64;
+  --neutral-800: 38 38 38;
+  --neutral-900: 23 23 23;
+
+  --primary-50: 239 246 255;
+  --primary-100: 219 234 254;
+  --primary-700: 29 78 216;
+
+  --success-50: 240 253 244;
+  --success-600: 22 163 74;
+
+  --warning-50: 255 251 235;
+  --warning-600: 217 119 6;
+
+  --error-50: 254 242 242;
+  --error-200: 254 202 202;
+  --error-600: 220 38 38;
+}
+
+.dark {
+  --surface: 30 41 59;
+  --neutral-50: 15 23 42;
+  --neutral-100: 30 41 59;
+  --neutral-200: 51 65 85;
+  --neutral-300: 71 85 105;
+  --neutral-400: 100 116 139;
+  --neutral-500: 148 163 184;
+  --neutral-600: 203 213 225;
+  --neutral-700: 226 232 240;
+  --neutral-800: 241 245 249;
+  --neutral-900: 248 250 252;
+
+  --primary-50: 23 37 84;
+  --primary-100: 30 58 138;
+  --primary-700: 147 197 253;
+
+  --success-50: 20 83 45;
+  --success-600: 74 222 128;
+
+  --warning-50: 120 53 15;
+  --warning-600: 251 191 36;
+
+  --error-50: 127 29 29;
+  --error-200: 185 28 28;
+  --error-600: 252 165 165;
+}
 
 body {
-  @apply bg-neutral-50 text-neutral-900;
+  @apply bg-neutral-50 text-neutral-900 antialiased transition-colors duration-150;
 }
 
 html {
   scroll-behavior: smooth;
+}
+
+/* Automatic surface & form control theming in Dark Mode */
+.dark .bg-white {
+  background-color: rgb(var(--surface));
+}
+
+.dark input,
+.dark select,
+.dark textarea {
+  background-color: rgb(15 23 42);
+  color: rgb(var(--neutral-900));
+  border-color: rgb(var(--neutral-300));
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: rgb(var(--neutral-400));
+}
+
+.dark pre {
+  background-color: rgb(15 23 42);
+  color: rgb(var(--neutral-700));
+}
+
+@media print {
+  :root,
+  .dark {
+    --surface: 255 255 255;
+    --neutral-50: 255 255 255;
+    --neutral-900: 23 23 23;
+  }
+  body {
+    background: #ffffff !important;
+    color: #171717 !important;
+  }
+  main {
+    overflow: visible !important;
+    padding: 0 !important;
+  }
+  .shadow-sm,
+  .shadow-md,
+  .shadow-xl {
+    box-shadow: none !important;
+  }
 }

@@ -1,1 +1,1 @@
-export { default as AppRouter } from './router/AppRouter';
+export { default as AppRouter } from './AppRouter';

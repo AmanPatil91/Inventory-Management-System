@@ -1,0 +1,77 @@
+export const ROLES = Object.freeze({
+  ADMIN: 'admin',
+  MANAGER: 'manager',
+  STAFF: 'staff',
+});
+
+export const PERMISSIONS = Object.freeze({
+  USERS_VIEW: 'users:view',
+  USERS_MANAGE: 'users:manage',
+  DASHBOARD_VIEW: 'dashboard:view',
+  PRODUCTS_VIEW: 'products:view',
+  PRODUCTS_MANAGE: 'products:manage',
+  CATEGORIES_VIEW: 'categories:view',
+  CATEGORIES_MANAGE: 'categories:manage',
+  INVENTORY_VIEW: 'inventory:view',
+  INVENTORY_MANAGE: 'inventory:manage',
+  PURCHASES_VIEW: 'purchases:view',
+  PURCHASES_MANAGE: 'purchases:manage',
+  SALES_VIEW: 'sales:view',
+  SALES_MANAGE: 'sales:manage',
+  SUPPLIERS_VIEW: 'suppliers:view',
+  SUPPLIERS_MANAGE: 'suppliers:manage',
+  CUSTOMERS_VIEW: 'customers:view',
+  CUSTOMERS_MANAGE: 'customers:manage',
+  REPORTS_VIEW: 'reports:view',
+  NOTIFICATIONS_VIEW: 'notifications:view',
+});
+
+export const ROLE_PERMISSIONS = Object.freeze({
+  [ROLES.ADMIN]: Object.freeze(Object.values(PERMISSIONS)),
+  [ROLES.MANAGER]: Object.freeze([
+    PERMISSIONS.DASHBOARD_VIEW,
+    PERMISSIONS.PRODUCTS_VIEW,
+    PERMISSIONS.PRODUCTS_MANAGE,
+    PERMISSIONS.CATEGORIES_VIEW,
+    PERMISSIONS.CATEGORIES_MANAGE,
+    PERMISSIONS.INVENTORY_VIEW,
+    PERMISSIONS.INVENTORY_MANAGE,
+    PERMISSIONS.PURCHASES_VIEW,
+    PERMISSIONS.PURCHASES_MANAGE,
+    PERMISSIONS.SALES_VIEW,
+    PERMISSIONS.SALES_MANAGE,
+    PERMISSIONS.SUPPLIERS_VIEW,
+    PERMISSIONS.SUPPLIERS_MANAGE,
+    PERMISSIONS.CUSTOMERS_VIEW,
+    PERMISSIONS.CUSTOMERS_MANAGE,
+    PERMISSIONS.REPORTS_VIEW,
+    PERMISSIONS.NOTIFICATIONS_VIEW,
+  ]),
+  [ROLES.STAFF]: Object.freeze([
+    PERMISSIONS.DASHBOARD_VIEW,
+    PERMISSIONS.PRODUCTS_VIEW,
+    PERMISSIONS.CATEGORIES_VIEW,
+    PERMISSIONS.INVENTORY_VIEW,
+    PERMISSIONS.SALES_VIEW,
+    PERMISSIONS.SALES_MANAGE,
+    PERMISSIONS.CUSTOMERS_VIEW,
+    PERMISSIONS.NOTIFICATIONS_VIEW,
+  ]),
+});
+
+export function getPermissionsForRole(role) {
+  return ROLE_PERMISSIONS[role] ? [...ROLE_PERMISSIONS[role]] : [];
+}
+
+export const HTTP_STATUS = Object.freeze({
+  OK: 200,
+  CREATED: 201,
+  NO_CONTENT: 204,
+  BAD_REQUEST: 400,
+  UNAUTHORIZED: 401,
+  FORBIDDEN: 403,
+  NOT_FOUND: 404,
+  CONFLICT: 409,
+  TOO_MANY_REQUESTS: 429,
+  INTERNAL_SERVER_ERROR: 500,
+});

@@ -1,1 +1,1 @@
-export { default as DashboardLayout } from './layout/DashboardLayout';
+export { default as DashboardLayout } from './DashboardLayout';

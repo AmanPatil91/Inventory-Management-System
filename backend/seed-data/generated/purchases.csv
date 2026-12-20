@@ -1,0 +1,36 @@
+purchaseNumber,supplierEmail,supplierName,purchaseDate,sku,quantity,purchaseRate,discount,taxPercentage,notes
+PO-SEED-001,patilaman94077@gmail.com,Aman Patil,2026-10-11,SKU-0001,22,95,0,5,FMCG replenishment
+PO-SEED-001,patilaman94077@gmail.com,Aman Patil,2026-10-11,SKU-0002,27,32,0,18,FMCG replenishment
+PO-SEED-002,sales@mhfoods.example,Maharashtra Foods Supply,2026-10-15,SKU-0003,29,28,0,5,Scheduled restock order
+PO-SEED-002,sales@mhfoods.example,Maharashtra Foods Supply,2026-10-15,SKU-0004,34,72,0,18,Scheduled restock order
+PO-SEED-003,orders@shreedistributors.example,Shree Distributors,2026-10-19,SKU-0005,36,30,0,5,FMCG replenishment
+PO-SEED-003,orders@shreedistributors.example,Shree Distributors,2026-10-19,SKU-0006,41,25,0,18,FMCG replenishment
+PO-SEED-004,patilaman94077@gmail.com,Aman Patil,2026-10-23,SKU-0007,43,22,25,18,Scheduled restock order
+PO-SEED-004,patilaman94077@gmail.com,Aman Patil,2026-10-23,SKU-0008,48,72,0,12,Scheduled restock order
+PO-SEED-005,sales@mhfoods.example,Maharashtra Foods Supply,2026-10-27,SKU-0009,50,92,0,12,FMCG replenishment
+PO-SEED-005,sales@mhfoods.example,Maharashtra Foods Supply,2026-10-27,SKU-0010,15,98,0,12,FMCG replenishment
+PO-SEED-006,orders@shreedistributors.example,Shree Distributors,2026-10-31,SKU-0011,17,56,0,0,Scheduled restock order
+PO-SEED-006,orders@shreedistributors.example,Shree Distributors,2026-10-31,SKU-0012,22,32,0,12,Scheduled restock order
+PO-SEED-007,patilaman94077@gmail.com,Aman Patil,2026-11-04,SKU-0013,24,10,0,12,FMCG replenishment
+PO-SEED-007,patilaman94077@gmail.com,Aman Patil,2026-11-04,SKU-0014,29,30,0,18,FMCG replenishment
+PO-SEED-008,sales@mhfoods.example,Maharashtra Foods Supply,2026-11-08,SKU-0015,31,16,25,12,Scheduled restock order
+PO-SEED-008,sales@mhfoods.example,Maharashtra Foods Supply,2026-11-08,SKU-0016,36,18,0,12,Scheduled restock order
+PO-SEED-009,orders@shreedistributors.example,Shree Distributors,2026-11-12,SKU-0017,38,42,0,12,FMCG replenishment
+PO-SEED-009,orders@shreedistributors.example,Shree Distributors,2026-11-12,SKU-0018,43,24,0,12,FMCG replenishment
+PO-SEED-010,patilaman94077@gmail.com,Aman Patil,2026-11-16,SKU-0019,45,16,0,12,Scheduled restock order
+PO-SEED-010,patilaman94077@gmail.com,Aman Patil,2026-11-16,SKU-0020,50,12,0,12,Scheduled restock order
+PO-SEED-011,sales@mhfoods.example,Maharashtra Foods Supply,2026-11-20,SKU-0001,52,95,0,5,FMCG replenishment
+PO-SEED-011,sales@mhfoods.example,Maharashtra Foods Supply,2026-11-20,SKU-0002,17,32,0,18,FMCG replenishment
+PO-SEED-012,orders@shreedistributors.example,Shree Distributors,2026-11-24,SKU-0003,19,28,25,5,Scheduled restock order
+PO-SEED-012,orders@shreedistributors.example,Shree Distributors,2026-11-24,SKU-0004,24,72,0,18,Scheduled restock order
+PO-SEED-013,patilaman94077@gmail.com,Aman Patil,2026-11-28,SKU-0005,26,30,0,5,FMCG replenishment
+PO-SEED-013,patilaman94077@gmail.com,Aman Patil,2026-11-28,SKU-0006,31,25,0,18,FMCG replenishment
+PO-SEED-014,sales@mhfoods.example,Maharashtra Foods Supply,2026-12-02,SKU-0007,33,22,0,18,Scheduled restock order
+PO-SEED-014,sales@mhfoods.example,Maharashtra Foods Supply,2026-12-02,SKU-0008,38,72,0,12,Scheduled restock order
+PO-SEED-015,orders@shreedistributors.example,Shree Distributors,2026-12-06,SKU-0009,40,92,0,12,FMCG replenishment
+PO-SEED-015,orders@shreedistributors.example,Shree Distributors,2026-12-06,SKU-0010,45,98,0,12,FMCG replenishment
+PO-SEED-016,patilaman94077@gmail.com,Aman Patil,2026-12-10,SKU-0011,47,56,25,0,Scheduled restock order
+PO-SEED-016,patilaman94077@gmail.com,Aman Patil,2026-12-10,SKU-0012,52,32,0,12,Scheduled restock order
+PO-SEED-017,sales@mhfoods.example,Maharashtra Foods Supply,2026-12-14,SKU-0013,54,10,0,12,FMCG replenishment
+PO-SEED-017,sales@mhfoods.example,Maharashtra Foods Supply,2026-12-14,SKU-0014,19,30,0,18,FMCG replenishment
+PO-SEED-018,orders@shreedistributors.example,Shree Distributors,2026-12-18,SKU-0015,21,16,0,12,Scheduled restock order
